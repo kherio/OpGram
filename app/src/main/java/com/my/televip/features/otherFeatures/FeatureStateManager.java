@@ -38,7 +38,12 @@ public class FeatureStateManager {
         ConfigPreferences.putString(KEY_PROFILE, className);
     }
 
+    private static boolean resetDone = false;
+
     public static void reset() {
+        // Only once per process: a missing class must never re-trigger init in a loop
+        if (resetDone) return;
+        resetDone = true;
         ConfigPreferences.remove(KEY_CHAT);
         ConfigPreferences.remove(KEY_CHAT_BOOL);
         ConfigPreferences.remove(KEY_PROFILE);

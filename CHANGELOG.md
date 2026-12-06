@@ -2,6 +2,9 @@
 
 All notable changes to OpGram are documented here.
 
+## 1.15.1
+- Fix: Telegram froze on launch (ANR) when the chat/profile class could not be resolved for the installed build; the feature init no longer loops and simply skips the hooks.
+
 ## 1.15.0
 - Telegram Web 13.4.2 (versionCode 73949) support: new mapping (classes, methods and fields found by comparing the 13.2.0 and 13.4.2 builds) and the changed signatures (settings entry, gallery button, short numbers, message database).
 - Play 13.2.0: mapped MessagesStorage.getInstance.

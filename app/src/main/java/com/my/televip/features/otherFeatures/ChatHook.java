@@ -35,7 +35,10 @@ public class ChatHook {
         if (initialized || ClientManager.is(ClientManager.Client.Nagram) || ClientManager.is(ClientManager.Client.TelegramPlus)) return;
 
         Class<?> clazz = ClassLoad.getClass(className);
-        if (clazz == null) FeatureStateManager.reset();
+        if (clazz == null) {
+            if (!ClientManager.is(ClientManager.Client.TelegramWeb)) FeatureStateManager.reset();
+            return;
+        }
         try {
             initialized = true;
             HMethod.hookMethod(ClassLoad.getClass(ClassNames.CHAT_ACTIVITY), Obfuscate.getMethodName("ChatActivity", "createView"), ArgsResolver.merge("createView", new Class[]{Context.class}, new BaseMethodHook() {
@@ -127,7 +130,7 @@ public class ChatHook {
                 }
             });
         } catch (Throwable t){
-            FeatureStateManager.reset();
+            Logger.e(t);
         }
     }
 }

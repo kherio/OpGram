@@ -25,7 +25,10 @@ public class ProfileHook {
         if (initialized || className == null) return;
 
         Class<?> clazz = ClassLoad.getClass(className);
-        if (clazz == null) FeatureStateManager.reset();
+        if (clazz == null) {
+            if (!ClientManager.is(ClientManager.Client.TelegramWeb)) FeatureStateManager.reset();
+            return;
+        }
 
         initialized = true;
 

@@ -2,6 +2,9 @@
 
 All notable changes to OpGram are documented here.
 
+## 1.15.5
+- 13.4.4: add the missing MessagesStorage.database field to the mapping.
+
 ## 1.15.4
 - Fix: OpGram settings did nothing on Telegram Web 13.4.4 (root FrameLayout field was null); now falls back to the attached root FrameLayout.
 

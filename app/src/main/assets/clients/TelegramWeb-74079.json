@@ -613,6 +613,11 @@
    "c": "LaunchActivity",
    "o": "frameLayout",
    "r": "t0"
+  },
+  {
+   "c": "MessagesStorage",
+   "o": "database",
+   "r": "b"
   }
  ]
 }

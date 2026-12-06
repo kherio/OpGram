@@ -2,6 +2,9 @@
 
 All notable changes to OpGram are documented here.
 
+## 1.15.3
+- Diagnostics: if opening the OpGram settings fails, the error is shown in a toast and logged.
+
 ## 1.15.2
 - Telegram Web 13.4.4 (versionCode 74079) support: new mapping (40 classes, 65 methods, 25 fields) derived from 13.4.2; R8 renamed most classes between both builds.
 

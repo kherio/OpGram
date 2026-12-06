@@ -38,6 +38,13 @@ public class SettingsController {
             registerBackCallback();
         } catch (Throwable e) {
             Logger.e(e);
+            try {
+                Throwable root = e;
+                while (root.getCause() != null) root = root.getCause();
+                final String msg = "OpGram: " + root.getClass().getSimpleName() + ": " + root.getMessage();
+                final android.app.Activity act = Utils.getCurrentActivity();
+                if (act != null) act.runOnUiThread(() -> android.widget.Toast.makeText(act, msg, android.widget.Toast.LENGTH_LONG).show());
+            } catch (Throwable ignored) {}
         }
     }
 

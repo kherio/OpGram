@@ -130,6 +130,7 @@ public class SettingsHook {
                             UItem uItem = new UItem(uItemArg);
                             if (uItem.getUItem() != null) {
                                 if (uItem.getID() == 8353847) {
+                                    Logger.e("OpGram entry clicked");
                                     settingsController.openView();
                                 }
                             }

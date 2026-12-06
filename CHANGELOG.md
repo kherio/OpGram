@@ -2,6 +2,9 @@
 
 All notable changes to OpGram are documented here.
 
+## 1.15.4
+- Fix: OpGram settings did nothing on Telegram Web 13.4.4 (root FrameLayout field was null); now falls back to the attached root FrameLayout.
+
 ## 1.15.3
 - Diagnostics: if opening the OpGram settings fails, the error is shown in a toast and logged.
 

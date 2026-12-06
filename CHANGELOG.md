@@ -2,6 +2,10 @@
 
 All notable changes to OpGram are documented here.
 
+## 1.15.0
+- Telegram Web 13.4.2 (versionCode 73949) support: new mapping (classes, methods and fields found by comparing the 13.2.0 and 13.4.2 builds) and the changed signatures (settings entry, gallery button, short numbers, message database).
+- Play 13.2.0: mapped MessagesStorage.getInstance.
+
 ## 1.14.0
 - New main menu: large title, a protection status panel (active protections, level, tips that jump to Security) and the list of sections.
 

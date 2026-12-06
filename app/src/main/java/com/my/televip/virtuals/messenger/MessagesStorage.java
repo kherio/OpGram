@@ -16,8 +16,12 @@ public class MessagesStorage {
     }
 
     public SQLiteDatabase getDatabase() {
-
-        return new SQLiteDatabase(XposedHelpers.callMethod(messagesStorage, Obfuscate.getMethodName("MessagesStorage", "getDatabase")));
+        try {
+            return new SQLiteDatabase(XposedHelpers.callMethod(messagesStorage, Obfuscate.getMethodName("MessagesStorage", "getDatabase")));
+        } catch (NoSuchMethodError e) {
+            // Web 13.4.x inlined the getter: read the field directly
+            return new SQLiteDatabase(XposedHelpers.getObjectField(messagesStorage, Obfuscate.getFieldName("MessagesStorage", "database")));
+        }
     }
 
     public DispatchQueue getStorageQueue() {

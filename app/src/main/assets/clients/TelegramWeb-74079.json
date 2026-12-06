@@ -1,0 +1,618 @@
+{
+ "classes": [
+  {
+   "o": "org.telegram.ui.ChatActivity",
+   "r": "rr1"
+  },
+  {
+   "o": "org.telegram.ui.ActionBar.Theme",
+   "r": "gib"
+  },
+  {
+   "o": "org.telegram.ui.ActionBar.ActionBarMenuItem",
+   "r": "p7"
+  },
+  {
+   "o": "org.telegram.ui.Cells.ChatMessageCell",
+   "r": "c92"
+  },
+  {
+   "o": "org.telegram.ui.Cells.TextCheckCell",
+   "r": "efb"
+  },
+  {
+   "o": "org.telegram.ui.Cells.HeaderCell",
+   "r": "kb5"
+  },
+  {
+   "o": "org.telegram.ui.Cells.TextSettingsCell",
+   "r": "ygb"
+  },
+  {
+   "o": "org.telegram.ui.Cells.ShadowSectionCell",
+   "r": "b7a"
+  },
+  {
+   "o": "org.telegram.ui.ActionBar.SimpleTextView",
+   "r": "lga"
+  },
+  {
+   "o": "org.telegram.ui.SettingsActivity",
+   "r": "j6a"
+  },
+  {
+   "o": "org.telegram.ui.Components.UItem",
+   "r": "g2c"
+  },
+  {
+   "o": "org.telegram.ui.ActionBar.AlertDialog.Builder",
+   "r": "org.telegram.ui.ActionBar.AlertDialog$Builder"
+  },
+  {
+   "o": "androidx.collection.LongSparseArray",
+   "r": "hd6"
+  },
+  {
+   "o": "org.telegram.ui.Stories.PeerStoriesView$StoryItemHolder",
+   "r": "l28"
+  },
+  {
+   "o": "org.telegram.ui.Stories.StoriesController",
+   "r": "n0b"
+  },
+  {
+   "o": "org.telegram.messenger.browser.Browser",
+   "r": "fx0"
+  },
+  {
+   "o": "org.telegram.ui.ActionBar.BaseFragment",
+   "r": "org.telegram.ui.ActionBar.e"
+  },
+  {
+   "o": "org.telegram.ui.Components.UniversalAdapter",
+   "r": "p3c"
+  },
+  {
+   "o": "org.telegram.ui.ActionBar.ActionBar",
+   "r": "org.telegram.ui.ActionBar.a"
+  },
+  {
+   "o": "org.telegram.ui.ActionBar.ActionBar$ActionBarMenuOnItemClick",
+   "r": "b6"
+  },
+  {
+   "o": "org.telegram.ui.ChatActivity$MenuItemClick",
+   "r": "fn1"
+  },
+  {
+   "o": "org.telegram.ui.ProfileActivity$MenuItemClick",
+   "r": "qm8"
+  },
+  {
+   "o": "org.telegram.ui.ChatActivity$ChatMessageCellDelegate",
+   "r": "br1"
+  },
+  {
+   "o": "org.telegram.messenger.MessagesController",
+   "r": "l87"
+  },
+  {
+   "o": "org.telegram.messenger.MessagesStorage",
+   "r": "ab7"
+  },
+  {
+   "o": "org.telegram.messenger.MessageObject",
+   "r": "e07"
+  },
+  {
+   "o": "org.telegram.messenger.NotificationCenter",
+   "r": "fj7"
+  },
+  {
+   "o": "org.telegram.messenger.NotificationsController",
+   "r": "el7"
+  },
+  {
+   "o": "org.telegram.messenger.UserConfig",
+   "r": "e5c"
+  },
+  {
+   "o": "org.telegram.messenger.FileLoader",
+   "r": "m74"
+  },
+  {
+   "o": "org.telegram.messenger.ImageLocation",
+   "r": "fj5"
+  },
+  {
+   "o": "org.telegram.messenger.AndroidUtilities",
+   "r": "hl"
+  },
+  {
+   "o": "org.telegram.messenger.ApplicationLoader",
+   "r": "org.telegram.messenger.a"
+  },
+  {
+   "o": "org.telegram.messenger.LocaleController",
+   "r": "a76"
+  },
+  {
+   "o": "org.telegram.messenger.DownloadController",
+   "r": "sl3"
+  },
+  {
+   "o": "org.telegram.messenger.FileLoadOperation",
+   "r": "w64"
+  },
+  {
+   "o": "org.telegram.messenger.SharedConfig",
+   "r": "k9a"
+  },
+  {
+   "o": "org.telegram.ui.SettingsActivity$SettingCell",
+   "r": "g6a"
+  },
+  {
+   "o": "org.telegram.ui.SettingsActivity$SettingCell$Factory",
+   "r": "f6a"
+  },
+  {
+   "o": "org.telegram.ui.ActionBar.AlertDialog$OnButtonClickListener",
+   "r": "id"
+  }
+ ],
+ "methods": [
+  {
+   "c": "ChatActivity",
+   "o": "createPinnedMessageView",
+   "r": "b6"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "updatePinnedMessageView",
+   "r": "gd"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "fillMessageMenu",
+   "r": "I6"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "processSelectedOption",
+   "r": "Ta"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "scrollToMessageId",
+   "r": "tb"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "hasSelectedNoforwardsMessage",
+   "r": "z7"
+  },
+  {
+   "c": "ActionBarMenuItem",
+   "o": "addSubItem",
+   "r": "A"
+  },
+  {
+   "c": "ActionBarMenuItem",
+   "o": "lazilyAddSubItem",
+   "r": "A"
+  },
+  {
+   "c": "Theme",
+   "o": "isCurrentThemeDark",
+   "r": "h1"
+  },
+  {
+   "c": "ChatMessageCell",
+   "o": "measureTime",
+   "r": "Z2"
+  },
+  {
+   "c": "TextCheckCell",
+   "o": "setTextAndCheck",
+   "r": "f"
+  },
+  {
+   "c": "TextCheckCell",
+   "o": "setTextAndValueAndCheck",
+   "r": "g"
+  },
+  {
+   "c": "TextSettingsCell",
+   "o": "setText",
+   "r": "b"
+  },
+  {
+   "c": "TextSettingsCell",
+   "o": "setTextAndValue",
+   "r": "c"
+  },
+  {
+   "c": "SettingsActivity",
+   "o": "fillItems",
+   "r": "a0"
+  },
+  {
+   "c": "SettingsActivity",
+   "o": "onClick",
+   "r": "i0"
+  },
+  {
+   "c": "AlertDialog$Builder",
+   "o": "show",
+   "r": "o"
+  },
+  {
+   "c": "AlertDialog$Builder",
+   "o": "setView",
+   "r": "n"
+  },
+  {
+   "c": "AlertDialog$Builder",
+   "o": "setTitle",
+   "r": "k"
+  },
+  {
+   "c": "AlertDialog$Builder",
+   "o": "setMessage",
+   "r": "f"
+  },
+  {
+   "c": "AlertDialog$Builder",
+   "o": "setPositiveButton",
+   "r": "j"
+  },
+  {
+   "c": "AlertDialog$Builder",
+   "o": "setNegativeButton",
+   "r": "g"
+  },
+  {
+   "c": "AlertDialog$Builder",
+   "o": "setNeutralButton",
+   "r": "h"
+  },
+  {
+   "c": "LongSparseArray",
+   "o": "get",
+   "r": "f"
+  },
+  {
+   "c": "SecretMediaViewer",
+   "o": "closePhoto",
+   "r": "c"
+  },
+  {
+   "c": "PhotoViewer",
+   "o": "setIsAboutToSwitchToIndex",
+   "r": "P1"
+  },
+  {
+   "c": "PeerStoriesView$StoryItemHolder",
+   "o": "allowScreenshots",
+   "r": "a"
+  },
+  {
+   "c": "ActionBar$ActionBarMenuOnItemClick",
+   "o": "onItemClick",
+   "r": "b"
+  },
+  {
+   "c": "ProfileActivity",
+   "o": "createActionBarMenu",
+   "r": "L1"
+  },
+  {
+   "c": "ProfileActivity",
+   "o": "updateProfileData",
+   "r": "e4"
+  },
+  {
+   "c": "ChatActivity$ChatMessageCellDelegate",
+   "o": "didPressImage",
+   "r": "q0"
+  },
+  {
+   "c": "PhotoViewer",
+   "o": "getInstance",
+   "r": "r0"
+  },
+  {
+   "c": "PhotoViewer",
+   "o": "setParentActivity",
+   "r": "T1"
+  },
+  {
+   "c": "SimpleTextView",
+   "o": "setText",
+   "r": "l"
+  },
+  {
+   "c": "MessagesController",
+   "o": "processUpdateArray",
+   "r": "Y3"
+  },
+  {
+   "c": "MessagesController",
+   "o": "deleteMessages",
+   "r": "Z"
+  },
+  {
+   "c": "MessagesStorage",
+   "o": "markMessagesAsDeleted",
+   "r": "Q0"
+  },
+  {
+   "c": "MessagesStorage",
+   "o": "getDatabase",
+   "r": "o"
+  },
+  {
+   "c": "NotificationCenter",
+   "o": "postNotificationName",
+   "r": "k"
+  },
+  {
+   "c": "NotificationsController",
+   "o": "removeDeletedMessagesFromNotifications",
+   "r": "M"
+  },
+  {
+   "c": "MessagesStorage",
+   "o": "putMessages",
+   "r": "j1"
+  },
+  {
+   "c": "MessageObject",
+   "o": "getDialogId",
+   "r": "B0"
+  },
+  {
+   "c": "MessageObject",
+   "o": "getDocument",
+   "r": "G0"
+  },
+  {
+   "c": "UserConfig",
+   "o": "isPremium",
+   "r": "p"
+  },
+  {
+   "c": "UserConfig",
+   "o": "getClientUserId",
+   "r": "e"
+  },
+  {
+   "c": "UserConfig",
+   "o": "getInstance",
+   "r": "h"
+  },
+  {
+   "c": "UserConfig",
+   "o": "getCurrentUser",
+   "r": "f"
+  },
+  {
+   "c": "MessagesController",
+   "o": "getInstance",
+   "r": "s1"
+  },
+  {
+   "c": "MessagesController",
+   "o": "getInputPeer",
+   "r": "j1"
+  },
+  {
+   "c": "FileLoader",
+   "o": "getInstance",
+   "r": "H"
+  },
+  {
+   "c": "FileLoader",
+   "o": "getPathToMessage",
+   "r": "N"
+  },
+  {
+   "c": "FileLoader",
+   "o": "getDocumentFileName",
+   "r": "C"
+  },
+  {
+   "c": "FileLoader",
+   "o": "loadFile",
+   "r": "Z"
+  },
+  {
+   "c": "FileLoader",
+   "o": "loadFileImage",
+   "r": "X"
+  },
+  {
+   "c": "FileLoader",
+   "o": "getClosestPhotoSizeWithSize",
+   "r": "v"
+  },
+  {
+   "c": "ImageLocation",
+   "o": "getForPhoto",
+   "r": "i"
+  },
+  {
+   "c": "MediaController",
+   "o": "saveFile",
+   "r": "g0"
+  },
+  {
+   "c": "AndroidUtilities",
+   "o": "isTabletInternal",
+   "r": "S1"
+  },
+  {
+   "c": "LocaleController",
+   "o": "getInstance",
+   "r": "D0"
+  },
+  {
+   "c": "LocaleController",
+   "o": "formatShortNumber",
+   "r": "S"
+  },
+  {
+   "c": "LocaleController",
+   "o": "formatDateOnline",
+   "r": "w"
+  },
+  {
+   "c": "DownloadController",
+   "o": "canPreloadStories",
+   "r": "f"
+  },
+  {
+   "c": "FileLoadOperation",
+   "o": "updateParams",
+   "r": "r"
+  },
+  {
+   "c": "SettingsActivity$SettingCell$Factory",
+   "o": "of",
+   "r": "i"
+  },
+  {
+   "c": "AlertDialog$OnButtonClickListener",
+   "o": "onClick",
+   "r": "w"
+  }
+ ],
+ "fields": [
+  {
+   "c": "Theme",
+   "o": "chat_timePaint",
+   "r": "T2"
+  },
+  {
+   "c": "ChatMessageCell",
+   "o": "timeWidth",
+   "r": "Hb"
+  },
+  {
+   "c": "TextCheckCell",
+   "o": "textView",
+   "r": "c"
+  },
+  {
+   "c": "TextSettingsCell",
+   "o": "textView",
+   "r": "b"
+  },
+  {
+   "c": "UItem",
+   "o": "id",
+   "r": "d"
+  },
+  {
+   "c": "UItem",
+   "o": "text",
+   "r": "m"
+  },
+  {
+   "c": "UItem",
+   "o": "subtext",
+   "r": "n"
+  },
+  {
+   "c": "AlertDialog$Builder",
+   "o": "alertDialog",
+   "r": "a"
+  },
+  {
+   "c": "Switch",
+   "o": "isChecked",
+   "r": "h"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "this$0",
+   "r": "b"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "headerItem",
+   "r": "j0"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "dialog_id",
+   "r": "l6"
+  },
+  {
+   "c": "MessagesController",
+   "o": "dialogMessagesByIds",
+   "r": "X"
+  },
+  {
+   "c": "MessagesController",
+   "o": "dialogMessage",
+   "r": "U"
+  },
+  {
+   "c": "MessageObject",
+   "o": "messageOwner",
+   "r": "k"
+  },
+  {
+   "c": "NotificationCenter",
+   "o": "messagesDeleted",
+   "r": "u"
+  },
+  {
+   "c": "ChatActivity",
+   "o": "selectedObject",
+   "r": "v5"
+  },
+  {
+   "c": "UserConfig",
+   "o": "selectedAccount",
+   "r": "t0"
+  },
+  {
+   "c": "ApplicationLoader",
+   "o": "applicationContext",
+   "r": "b"
+  },
+  {
+   "c": "FileLoadOperation",
+   "o": "downloadChunkSizeBig",
+   "r": "n"
+  },
+  {
+   "c": "FileLoadOperation",
+   "o": "maxDownloadRequests",
+   "r": "o"
+  },
+  {
+   "c": "FileLoadOperation",
+   "o": "maxDownloadRequestsBig",
+   "r": "p"
+  },
+  {
+   "c": "FileLoadOperation",
+   "o": "maxCdnParts",
+   "r": "q"
+  },
+  {
+   "c": "SettingsActivity$SettingCell",
+   "o": "iconView",
+   "r": "d"
+  },
+  {
+   "c": "LaunchActivity",
+   "o": "frameLayout",
+   "r": "t0"
+  }
+ ]
+}

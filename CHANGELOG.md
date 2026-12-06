@@ -2,6 +2,9 @@
 
 All notable changes to OpGram are documented here.
 
+## 1.15.2
+- Telegram Web 13.4.4 (versionCode 74079) support: new mapping (40 classes, 65 methods, 25 fields) derived from 13.4.2; R8 renamed most classes between both builds.
+
 ## 1.15.1
 - Fix: Telegram froze on launch (ANR) when the chat/profile class could not be resolved for the installed build; the feature init no longer loops and simply skips the hooks.
 

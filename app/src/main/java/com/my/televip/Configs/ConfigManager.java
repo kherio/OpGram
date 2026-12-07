@@ -12,6 +12,10 @@ import com.my.televip.features.extra.VoicePlaybackSpeed;
 import com.my.televip.features.extra.BatterySaver;
 import com.my.televip.features.extra.AppLock;
 import com.my.televip.features.extra.AntiTrack;
+import com.my.televip.features.extra.LinkGuard;
+import com.my.televip.features.extra.NewAccountAlert;
+import com.my.televip.features.extra.PrivacyGuard;
+import com.my.televip.features.extra.ShareGuard;
 import com.my.televip.features.extra.LocationGuard;
 import com.my.televip.features.extra.MediaCleaner;
 import com.my.televip.features.extra.ChatLock;
@@ -100,7 +104,7 @@ public class ConfigManager {
     public static ConfigItem showUserID;
     public static ConfigItem customCalendar;
     public static ConfigItem compactMode, settingsTheme, settingsAccent;
-    public static ConfigItem securityHeader, appLock, appLockTimeout, secureScreen, secureChats, totalDelete, antiTrack, privacyExposure, cleanMetadata, locationGuard, sessionsReview;
+    public static ConfigItem securityHeader, appLock, appLockTimeout, secureScreen, secureChats, totalDelete, antiTrack, privacyExposure, cleanMetadata, locationGuard, sessionsReview, privacyHarden, privacyWatch, linkGuard, shareGuard, newAccountAlert;
 
     public static boolean isCompact() { return compactMode != null && compactMode.isEnable(); }
 
@@ -288,6 +292,21 @@ public class ConfigManager {
 
         sessionsReview = new ConfigItem(ConfigItem.TEXT, Keys.SessionsReview);
         items.add(sessionsReview);
+
+        privacyHarden = new ConfigItem(ConfigItem.TEXT, Keys.PrivacyHarden);
+        items.add(privacyHarden);
+
+        privacyWatch = new ConfigItem(ConfigItem.SWITCH, Keys.PrivacyWatch, ConfigPreferences.getBoolean(Keys.PrivacyWatch), PrivacyGuard::watchInit);
+        items.add(privacyWatch);
+
+        linkGuard = new ConfigItem(ConfigItem.SWITCH, Keys.LinkGuard, ConfigPreferences.getBoolean(Keys.LinkGuard), LinkGuard::init);
+        items.add(linkGuard);
+
+        shareGuard = new ConfigItem(ConfigItem.SWITCH, Keys.ShareGuard, ConfigPreferences.getBoolean(Keys.ShareGuard), ShareGuard::init);
+        items.add(shareGuard);
+
+        newAccountAlert = new ConfigItem(ConfigItem.SWITCH, Keys.NewAccountAlert, ConfigPreferences.getBoolean(Keys.NewAccountAlert), NewAccountAlert::init);
+        items.add(newAccountAlert);
 
         items.add(shadows);
 
@@ -701,7 +720,7 @@ public class ConfigManager {
         viewItems.add(homeRow(Keys.HomeTitle));
         homeTipNames.clear();
         List<ConfigItem> tipItems = new ArrayList<>();
-        ConfigItem[] candidates = {appLock, secureScreen, cleanMetadata, locationGuard, antiTrack, secureChats};
+        ConfigItem[] candidates = {appLock, secureScreen, cleanMetadata, privacyWatch, locationGuard, linkGuard, antiTrack, secureChats};
         for (ConfigItem c : candidates) {
             if (c != null && !c.isEnable() && homeTipNames.size() < 3) {
                 homeTipNames.put("Tip:" + c.getKey(), c.getKey());

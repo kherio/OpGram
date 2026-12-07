@@ -79,7 +79,7 @@ public class MediaCleaner {
             File src = new File(path);
             if (!src.isFile() || src.length() < 4 || src.length() > 200L * 1024 * 1024) return null;
             try (InputStream in = new FileInputStream(src)) {
-                if (in.read() != 0xFF || in.read() != 0xD8) return null;
+                if (in.read() != 0xFF || in.read() != 0xD8) return FileCleaner.clean(path);
             }
             android.app.Application app = AndroidAppHelper.currentApplication();
             if (app == null) return null;

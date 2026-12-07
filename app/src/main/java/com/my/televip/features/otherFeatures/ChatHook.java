@@ -47,6 +47,8 @@ public class ChatHook {
                     try {
                         ChatActivity chatActivity = new ChatActivity(param.thisObject);
 
+                        try { com.my.televip.features.extra.NewAccountAlert.check(chatActivity.getDialogId()); } catch (Throwable ignored) {}
+
                         ActionBarMenuItem headerItem = chatActivity.getHeaderItem();
                         if (headerItem.getActionBarMenuItem() != null) {
 

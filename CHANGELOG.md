@@ -2,6 +2,15 @@
 
 All notable changes to OpGram are documented here.
 
+## 1.16.0
+Privacy hardening against other Telegram users extracting your personal data:
+- Harden my privacy: one tap tightens phone (nobody), find-by-number (contacts), last seen, groups, forwards, bio, birthday, photo and calls. Never loosens a rule.
+- Privacy watcher: checks the rules every 20 minutes and restores them if they were loosened.
+- Risky link warning: IP loggers, shorteners, punycode lookalikes, user@host tricks, raw IPs and group invite links opened from outside Telegram.
+- Confirm before sharing a contact card; one-time warning per group about your public @username.
+- Recent account hint based on user id when opening a private chat.
+- Metadata cleaning extended to Office/OpenDocument files, PDFs and MP4 videos with GPS (originals untouched).
+
 ## 1.15.5
 - 13.4.4: add the missing MessagesStorage.database field to the mapping.
 

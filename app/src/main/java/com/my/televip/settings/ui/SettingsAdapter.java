@@ -327,6 +327,9 @@ public class SettingsAdapter {
                         case Keys.PrivacyExposure:
                             com.my.televip.features.extra.PrivacyExposure.show((Activity) settingsController.getContext());
                             break;
+                        case Keys.PrivacyHarden:
+                            com.my.televip.features.extra.PrivacyGuard.show((Activity) settingsController.getContext());
+                            break;
                         case Keys.SessionsReview:
                             com.my.televip.features.extra.SessionsReview.show((Activity) settingsController.getContext());
                             break;

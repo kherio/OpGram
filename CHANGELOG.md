@@ -2,6 +2,9 @@
 
 All notable changes to OpGram are documented here.
 
+## 1.16.1
+- Telegram Web 13.4.6 (versionCode 74219) support: new mapping (40 classes, 65 methods, 26 fields) derived from 13.4.4.
+
 ## 1.16.0
 Privacy hardening against other Telegram users extracting your personal data:
 - Harden my privacy: one tap tightens phone (nobody), find-by-number (contacts), last seen, groups, forwards, bio, birthday, photo and calls. Never loosens a rule.
